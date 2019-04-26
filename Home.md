@@ -1,5 +1,23 @@
 # Video-understanding-dataset
+        x = res_layer4_1 + res_layer4_2
+        y = res_layer8_1 + res_layer8_2 + res_layer8_3
+        z = res_layer16_1 + res_layer16_2 + res_layer16_3 + res_layer16_4
+        
+        t = torch.cat([x, y, z, res_layer2_1],dim=2)
+        print("res_layer2_1",res_layer2_1.size())
+        print("x",x.size())
+        print("y",y.size())
+        print("z",z.size())
+        print("t",t.size())
 
+        # t = nn.AdaptiveAvgPool3d(1)(t)
+        # print("t",t.size())
+        t = t.view(-1, t.size(1))
+        print("t",t.size())
+        t = self.dp(t)
+        print("t",t.size())
+        t = self.fcc(t)
+        print("t",t.size())
 **Please feel free to pull a request.**
 
 **Note: ActivityNet v1.3, Kinetics-600, Moments in time, AVA will be used at [ActivityNet challenge 2018](http://activity-net.org/challenges/2018/)**
