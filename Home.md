@@ -20,6 +20,8 @@
         print("t",t.size())
 **Please feel free to pull a request.**
 
+https://github.com/USTC-Video-Understanding/I3D_Finetune
+
 **Note: ActivityNet v1.3, Kinetics-600, Moments in time, AVA will be used at [ActivityNet challenge 2018](http://activity-net.org/challenges/2018/)**
 
 ## Video Classification
